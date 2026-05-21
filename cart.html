@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="cart-header">
+        <div class="header-left">
+            <a href="index.html">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+        <h1 class="header-title">购物车</h1>
+        <div class="header-right">
+            <button class="edit-btn" id="editBtn">编辑</button>
+        </div>
+    </header>
+
+    <div class="cart-content" id="cartContent">
+        <div class="empty-cart" id="emptyCart">
+            <div class="empty-icon">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <p>购物车是空的</p>
+            <button class="go-shopping-btn">去逛逛</button>
+        </div>
+        <div class="cart-list" id="cartList">
+        </div>
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+        <div class="select-all">
+            <input type="checkbox" id="selectAll">
+            <span>全选</span>
+        </div>
+        <div class="footer-info">
+            <div class="total-section">
+                <span>合计：</span>
+                <span class="total-amount">¥0.00</span>
+            </div>
+            <p class="tip">不含配送费</p>
+        </div>
+        <button class="submit-btn" id="submitBtn">去结算(0)</button>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <i class="fas fa-home"></i>
+            <span>首页</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fas fa-utensils"></i>
+            <span>点餐</span>
+        </a>
+        <a href="cart.html" class="nav-item cart-nav active">
+            <i class="fas fa-shopping-cart"></i>
+            <span>购物车</span>
+            <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fas fa-user"></i>
+            <span>我的</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
